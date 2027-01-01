@@ -4068,11 +4068,11 @@
       "version": "",
       "notes": "تعريب كامل للقوائم والنصوص",
       "downloadUrl": "https://ta3reebat.net/Tarib_Professor_Layton_New_World_of_Steam_Installer.zip",
-      "sha256": "BF8739AC2BFB51C51345776E4CE3C44F7FE7223AB4C69555D5F5E0BA5B3ABC91",
+      "sha256": "8B7EB4BF3B86B15886757BBE368E5FB4C51689A60F7D775DB716647578F3693B",
       "installSubdir": "",
       "archiveType": "installer",
       "installerExe": "Tarib_Installer.exe",
-      "installerExeSha256": "C115C31D0BD7FF29958038F8D1ABE0BDC8AF471097EB664B70FBC06CE8D6B876"
+      "installerExeSha256": "1F826E3F21E5468D0371D8E860E49326DD33A5EC4F659B55121079C3411D261B"
     },
     {
       "id": "quarantine-zone-the-last-check",
